@@ -188,3 +188,4 @@ MIT License
 For issues and feature requests, please open a GitHub issue or contact: support@lumina-commerce.com
 
 # Lumino
+# Lumino
