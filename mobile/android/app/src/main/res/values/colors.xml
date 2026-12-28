@@ -1,0 +1,21 @@
+<resources>
+    <color name="primary">#FF1C1917</color>
+    <color name="primaryDark">#FF12100F</color>
+    <color name="primaryLight">#FF2A2623</color>
+    <color name="onPrimary">#FFFFFFFF</color>
+    <color name="secondary">#FF44403C</color>
+    <color name="onSecondary">#FFFFFFFF</color>
+    <color name="accent">#FFA16207</color>
+    <color name="onAccent">#FFFFFFFF</color>
+    <color name="background">#FFFAFAF9</color>
+    <color name="foreground">#FF0C0A09</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="muted">#FFE8ECF0</color>
+    <color name="mutedForeground">#FF475569</color>
+    <color name="border">#FFD6D3D1</color>
+    <color name="destructive">#FFDC2626</color>
+    <color name="onDestructive">#FFFFFFFF</color>
+    <color name="success">#FF059669</color>
+    <color name="warning">#FFD97706</color>
+    <color name="info">#FF2563EB</color>
+</resources>

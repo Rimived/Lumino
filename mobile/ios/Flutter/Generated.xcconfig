@@ -1,0 +1,16 @@
+# Flutter iOS metadata file
+FLUTTER_ROOT=/path/to/flutter
+FLUTTER_APPLICATION_PATH=/home/antix/Documents/SAAS/ecommerce-platform/mobile
+FLUTTER_TARGET=lib/main.dart
+FLUTTER_BUILD_MODE=debug
+FLUTTER_SKIP_BUILD_FRAMEWORKS=false
+FLUTTER_BUILD_DIRECTORY=build
+SYMROOT=${SOURCE_ROOT}/../build/ios
+FLUTTER_FRAMEWORK_DIR=/path/to/flutter/bin/cache/artifacts/engine/ios
+FLUTTER_BUILD_NAME=1.0.0
+FLUTTER_BUILD_NUMBER=1
+DART_DEFINES=RkxVVFRFUl9XRUJfQVVUT19ERVRFQ1JDQU1FTlRfT05F
+DART_OBFUSCATION=false
+TRACK_WIDGET_CREATION=true
+TREE_SHAKE_ICONS=false
+PACKAGE_CONFIG=.dart_tool/package_config.json

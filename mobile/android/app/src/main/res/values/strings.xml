@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Lumina Commerce</string>
+    <string name="launch_screen_background">@drawable/launch_background</string>
+</resources>

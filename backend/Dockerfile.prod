@@ -1,0 +1,35 @@
+# Multi-stage Dockerfile for Java Backend
+FROM eclipse-temurin:21-jre-jammy AS builder
+
+WORKDIR /build
+
+# Install Maven for building
+RUN apt-get update && apt-get install -y maven && rm -rf /var/lib/apt/lists/*
+
+COPY pom.xml .
+COPY src ./src
+
+RUN mvn clean package -DskipTests -q
+
+# Runtime stage
+FROM eclipse-temurin:21-jre-jammy
+
+WORKDIR /app
+
+# Create non-root user
+RUN groupadd -r lumina && useradd -r -g lumina lumina
+
+# Copy JAR from builder
+COPY --from=builder /build/target/ecommerce-backend-1.0.0.jar app.jar
+
+# Change ownership
+RUN chown -R lumina:lumina /app
+USER lumina
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
+  CMD wget --no-verbose --tries=1 --spider http://localhost:8080/actuator/health || exit 1
+
+EXPOSE 8080
+
+ENTRYPOINT ["java", "-jar", "app.jar"]

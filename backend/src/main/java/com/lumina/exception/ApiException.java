@@ -1,0 +1,18 @@
+package com.lumina.exception;
+
+import lombok.Getter;
+
+@Getter
+public class ApiException extends RuntimeException {
+
+    private final int statusCode;
+
+    public ApiException(String message, int statusCode) {
+        super(message);
+        this.statusCode = statusCode;
+    }
+
+    public ApiException(String message) {
+        this(message, 500);
+    }
+}
